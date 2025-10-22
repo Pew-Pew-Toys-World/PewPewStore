@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toy Pistols Shop</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    header { background: #111; color: #fff; padding: 15px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { width: 90%; margin: 20px auto; }
+    .product { background: #fff; padding: 20px; margin: 20px 0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .product img { max-width: 250px; border-radius: 5px; }
+    .product h2 { margin: 10px 0; }
+    .price { font-size: 18px; color: #e63946; font-weight: bold; }
+    form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    label { display: block; margin: 10px 0 5px; }
+    input, select { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; }
+    .buy-btn { background: #111; color: #fff; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+    .buy-btn:hover { background: #e63946; }
+    footer { background: #111; color: #fff; text-align: center; padding: 15px; margin-top: 30px; }
+    .hidden { display: none; }
+    .payment-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 20px; }
+    .payment-options div { text-align: center; flex: 1 1 300px; }
+    .payment-options img { width: 100%; max-width: 250px; border: 2px solid #000; border-radius: 10px; }
+    .whatsapp-link { display:inline-block; margin-top:10px; padding:10px 20px; background-color:#25D366; color:white; text-decoration:none; border-radius:5px; font-weight:bold; font-size:16px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔫 Toy Pistols Shop</h1>
+    <nav>
+      <a href="#buy">Buy</a>
+      <a href="#about">About</a>
+      <a href="#help">Help</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#shipping">Shipping</a>
+    </nav>
+  </header>
+
+  <!-- Shop Page -->
+  <div id="shopPage" class="container">
+    <section id="buy">
+      <h2>Choose Your Product</h2>
+
+      <div class="product">
+        <img src="https://i.postimg.cc/QMc7FnQB/Screenshot-2025-10-22-18-58-06-73-fd1e8ef594b195c55a3bba4818d0ce35.jpg" alt="Pink Toy Pistol" />
+        <h2>Pink Toy Pistol</h2>
+        <p class="price">₹219 (≈ $2.50 / €2.15 / £1.87 / ¥378)</p>
+      </div>
+
+      <div class="product">
+        <img src="https://i.postimg.cc/zXWpCpSP/IMG20251022135639.jpg" alt="Gray Toy Pistol" />
+        <h2>Gray Toy Pistol</h2>
+        <p class="price">₹219 (≈ $2.50 / €2.15 / £1.87 / ¥378)</p>
+      </div>
+
+      <div class="product">
+        <img src="https://i.postimg.cc/ZYxL70yd/Screenshot-2025-10-22-18-57-02-24-fd1e8ef594b195c55a3bba4818d0ce35.jpg" alt="Pink + Blue Toy Pistols" />
+        <h2>Bundle (Pink + Blue)</h2>
+        <p class="price">₹445 (≈ $5.07 / €4.37 / £3.80 / ¥768)</p>
+      </div>
+
+      <!-- Checkout Form -->
+      <h2>Checkout</h2>
+      <form id="checkoutForm" onsubmit="goToPayment(event)">
+        <label for="product">Select Product</label>
+        <select name="product" id="product" required>
+          <option value="pink">Pink Toy Pistol</option>
+          <option value="gray">Gray Toy Pistol</option>
+          <option value="bundle">Bundle (Pink + Blue)</option>
+        </select>
+
+        <label for="name">Full Name</label>
+        <input type="text" name="name" id="name" required />
+
+        <label for="address">Shipping Address</label>
+        <input type="text" name="address" id="address" required />
+
+        <label for="city">City</label>
+        <input type="text" name="city" id="city" required />
+
+        <label for="country">Country</label>
+        <input type="text" name="country" id="country" required />
+
+        <label for="zip">Postal Code</label>
+        <input type="text" name="zip" id="zip" required />
+
+        <button type="submit" class="buy-btn">Buy Now</button>
+      </form>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We provide fun, safe, and stylish toy pistols for play, cosplay, and gifting. Affordable prices with worldwide delivery.</p>
+    </section>
+
+    <section id="help">
+      <h2>Help</h2>
+      <p>Need assistance? Contact us via email or WhatsApp for quick support.</p>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p>Your information is safe with us. We only use it to process and deliver your orders.</p>
+    </section>
+
+    <section id="shipping">
+      <h2>Shipping</h2>
+      <p>🌍 We deliver worldwide. Standard delivery fee applies. Orders are shipped within 2-5 business days.</p>
+    </section>
+<section id="tutorial">
+  <h2>How to Use</h2>
+  <img src="https://i.postimg.cc/TYcHDCcJ/Screenshot-2025-10-22-18-57-52-21-fd1e8ef594b195c55a3bba4818d0ce35.jpg" 
+       alt="Tutorial" 
+       style="max-width:100%; border-radius:8px; margin-top:10px;" />
+  <p>Follow this guide to understand how to use your toy pistols safely and effectively.</p>
+</section>
+  </div>
+
+  <!-- Payment Page -->
+  <div id="paymentPage" class="container hidden">
+    <h2>Complete Your Payment</h2>
+    <div class="payment-options">
+      <div>
+        <h3>Pay via UPI</h3>
+        <img src="https://protoinfrastack.ivondy.com/media/nn5C7lxmgOZNhZ24MDmuwdDhIWrFjLmLSMrt" alt="UPI QR Code" />
+        <p>Scan using any UPI app like PhonePe, Google Pay, Paytm, BHIM, Amazon Pay, etc.</p>
+      </div>
+      <div>
+        <h3>Pay via PayPal</h3>
+        <img src="https://i.postimg.cc/xCj8kSbM/frame-1.png" alt="PayPal QR Code" />
+        <p>SCAN ME</p>
+        <p>Contact <strong>+91 9402751742</strong> for help if your country’s currency isn’t listed.</p>
+      </div>
+    </div>
+    <div style="margin-top:30px;">
+      📸 After payment, send screenshot to WhatsApp:<br>
+      <strong>+91 9402751742</strong><br>
+      <a class="whatsapp-link" id="whatsappLink" href="https://wa.me/919402751742?text=I%20have%20paid%20for%20Pink%20Toy%20Pistol" target="_blank">SEND SCREENSHOT</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Toy Pistols Shop | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function goToPayment(e) {
+      e.preventDefault();
+
+      // Get selected product
+      const productValue = document.getElementById('product').value;
+      let productName = '';
+
+      if (productValue === 'pink') {
+        productName = 'Pink Toy Pistol';
+      } else if (productValue === 'gray') {
+        productName = 'Gray Toy Pistol';
+      } else if (productValue === 'bundle') {
+        productName = 'Bundle (Pink + Blue)';
+      }
+
+      // Update WhatsApp link dynamically
+      const whatsappLink = document.getElementById('whatsappLink');
+      whatsappLink.href = 'https://wa.me/919402751742?text=I%20have%20paid%20for%20' + encodeURIComponent(productName);
+
+      // Show payment page
+      document.getElementById('shopPage').classList.add('hidden');
+      document.getElementById('paymentPage').classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+</body>
+</html>
